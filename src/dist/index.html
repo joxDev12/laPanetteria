@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 
 <head>
     <meta charset="UTF-8">
@@ -14,33 +14,33 @@
     <header class="p-0 mb-0">
         <nav class="navbar navbar-expand-lg p-0 m-0">
             <div class="container-fluid px-5 border-bottom border-2 border-brown py-0 align-items-center">
-                <a class="navbar-brand d-flex h-100 py-3" href="#">
-                    <img class="object-fit-cover" src="./assets/logo3.png" width="200px">
+                <a class="navbar-brand d-flex h-100 py-3" href="#home">
+                    <img class="object-fit-cover" src="./assets/logo3.png" alt="La Panetteria" width="200px">
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu"
-                    aria-controls="mobileMenu">
+                    aria-controls="mobileMenu" aria-label="Apri il menu">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="offcanvas offcanvas-end m-0" tabindex="-1" id="mobileMenu">
                     <div class="offcanvas-header">
-                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Chiudi il menu"></button>
                     </div>
                     <div class="offcanvas-body">
                         <ul class="navbar-nav nav-underline justify-content-end flex-grow-1 pe-3">
                             <li class="nav-item">
-                                <a class="nav-link active" href="#">Home</a>
+                                <a class="nav-link active" href="#home">Home</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Chi Siamo</a>
+                                <a class="nav-link" href="#chi-siamo">Chi Siamo</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">I Nostri Prodotti</a>
+                                <a class="nav-link" href="#prodotti">I Nostri Prodotti</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Laboratorio</a>
+                                <a class="nav-link" href="#laboratorio">Laboratorio</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">Contatti</a>
+                                <a class="nav-link" href="#contatti">Contatti</a>
                             </li>
                         </ul>
                     </div>
@@ -49,7 +49,7 @@
         </nav>
     </header>
     <main class="container-fluid m-0 p-0">
-        <section class="hero position-relative overflow-hidden align-content-center">
+        <section id="home" class="hero position-relative overflow-hidden align-content-center">
             <img class="position-absolute top-0 start-0 w-100 z-0 h-100 object-fit-cover" src="./assets/img/hero.jpeg"
                 alt="" />
 
@@ -92,13 +92,13 @@
 
                     <p class="lead mb-4 fw-light">
                         Pane, focacce, dolci e prodotti da forno realizzati artigianalmente con ingredienti selezionati
-                        e letivitazione naturale.
+                        e lievitazione naturale.
                     </p>
 
                     <div class="d-flex gap-3 flex-wrap">
-                        <button type="button" class="btn btn-beige-light text-white fw-medium rounded-1 btn-lg px-4">
+                        <a href="#prodotti" class="btn btn-beige-light text-white fw-medium rounded-1 btn-lg px-4">
                             SCOPRI I NOSTRI PRODOTTI
-                        </button>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -183,7 +183,7 @@
             </articole>
         </div>
 
-        <section class="container-fluid p-0 m-0 bg-gray-light py-5">
+        <section id="prodotti" class="container-fluid p-0 m-0 bg-gray-light py-5">
             <header
                 class="d-flex flex-column justify-content-center align-items-center align-content-center text-center">
                 <h3 class="fs-5">I NOSTRI PRODOTTI</h3>
@@ -223,7 +223,7 @@
                 <div class="col">
                     <article class="prod-card container-fluid d-flex flex-row flex-md-column h-100 gap-2 py-2">
                         <header class="col-5 col-md-12">
-                            <img class="img-fluid w-100 " src="./assets/img/pane.png">
+                            <img class="img-fluid w-100 " src="./assets/img/pane.png" alt="Pane artigianale">
                         </header>
                         <div class="d-flex flex-column h-100 ps-2 ps-md-0">
                             <main class="d-flex flex-column gap-2 pt-md-2 flex-grow-1">
@@ -250,7 +250,7 @@
                 <div class="col">
                     <article class="prod-card container-fluid d-flex flex-row flex-md-column h-100 gap-2 py-2">
                         <header class="col-5 col-md-12">
-                            <img class="img-fluid w-100" src="./assets/img/focacce.png">
+                            <img class="img-fluid w-100" src="./assets/img/focacce.png" alt="Focacce">
                         </header>
                         <div class="d-flex flex-column h-100 ps-2 ps-md-0">
                             <main class="d-flex flex-column gap-2 pt-md-2 flex-grow-1">
@@ -276,7 +276,7 @@
                 <div class="col">
                     <article class="prod-card container-fluid d-flex flex-row flex-md-column h-100 gap-2 py-2">
                         <header class="col-5 col-md-12">
-                            <img class="img-fluid w-100" src="./assets/img/pani_speciali.png">
+                            <img class="img-fluid w-100" src="./assets/img/pani_speciali.png" alt="Pani speciali">
                         </header>
                         <div class="d-flex flex-column h-100 ps-2 ps-md-0">
                             <main class="d-flex flex-column gap-2 pt-md-2 flex-grow-1">
@@ -301,7 +301,7 @@
                 <div class="col">
                     <article class="prod-card container-fluid d-flex flex-row flex-md-column h-100 gap-2 py-2">
                         <header class="col-5 col-md-12">
-                            <img class="img-fluid w-100" src="./assets/img/dolci_e_lievitati.png">
+                            <img class="img-fluid w-100" src="./assets/img/dolci_e_lievitati.png" alt="Dolci e lievitati">
                         </header>
                         <div class="d-flex flex-column h-100 ps-2 ps-md-0">
                             <main class="d-flex flex-column gap-2 pt-md-2 flex-grow-1">
@@ -326,7 +326,7 @@
                 <div class="col">
                     <article class="prod-card container-fluid d-flex flex-row flex-md-column h-100 gap-2 py-2">
                         <header class="col-5 col-md-12">
-                            <img class="img-fluid w-100" src="./assets/img/prodotti_da_forno.png">
+                            <img class="img-fluid w-100" src="./assets/img/prodotti_da_forno.png" alt="Prodotti da forno">
                         </header>
                         <div class="d-flex flex-column h-100 ps-2 ps-md-0">
                             <main class="d-flex flex-column gap-2 pt-md-2 flex-grow-1">
@@ -354,15 +354,15 @@
             </footer>
         </section>
 
-        <section class="about container-fluid d-flex flex-column-reverse flex-lg-row-reverse p-0">
+        <section id="chi-siamo" class="about container-fluid d-flex flex-column-reverse flex-lg-row-reverse p-0">
             <header class="col-12 col-lg-6 d-none d-lg-block">
-                <img class="object-fit-cover h-100 w-100" src="./assets/img/panettiere.png">
+                <img class="object-fit-cover h-100 w-100" src="./assets/img/panettiere.png" alt="Panettiere al lavoro">
             </header>
             <main
                 class="col-12 col-lg-6 d-flex flex-column justify-content-center align-items-center align-content-center py-5 px-5">
                 <div class="px-5 px-lg-3">
                     <h3 class="fs-5 fw-medium mt-5 mt-lg-0">CHI SIAMO</h3>
-                    <h2 class="display-1 fs-1">Una storia di farina, acqua e passione.</h2>
+                    <h2 id="laboratorio" class="display-1 fs-1">Una storia di farina, acqua e passione.</h2>
                     <div class="spiga-separatore-hero">
                         <span class="spiga-line-hero"></span>
 
@@ -504,10 +504,10 @@
 
 
                     <div class="d-flex gap-3 justify-content-center flex-wrap">
-                        <button type="button"
+                        <a href="#contatti"
                             class="btn btn-brown-light text-white fs-6 fw-medium rounded-1 btn-lg px-5 py-3 mt-4">
                             COME RAGGIUNGERCI
-                        </button>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -561,7 +561,7 @@
                             <span class="spiga-line"></span>
                         </div>
                         <div class="col-10 f-flex justify-content-center w-100 py-5">
-                            <img class=" object-fit-cover w-100 rounded-3" src="./assets/img/hero2_mobile.png">
+                            <img class=" object-fit-cover w-100 rounded-3" src="./assets/img/hero2_mobile.png" alt="">
                         </div>
 
 
@@ -572,10 +572,10 @@
 
 
                     <div class="d-flex gap-3 justify-content-center flex-wrap pt-3 pb-5">
-                        <button type="button"
+                        <a href="#contatti"
                             class="btn btn-brown-light text-white fs-6 fw-medium rounded-1 btn-lg px-5 py-3">
                             COME RAGGIUNGERCI
-                        </button>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -950,33 +950,27 @@
                         </div>
                     </div>
                     <div class="col-12 col-lg-6">
-                        <form class="d-flex flex-column gap-2">
+                        <div class="d-flex flex-column gap-2">
+                            <p class="mb-1 text-white">Anteprima grafica: l’iscrizione non è attiva e non raccoglie dati.</p>
                             <div class="row g-2">
                                 <div class="col-12 col-md">
                                     <label for="newsletterEmail" class="visually-hidden">La tua email</label>
                                     <input id="newsletterEmail" type="email" class="form-control form-control-lg"
-                                        placeholder="La tua email">
+                                        placeholder="La tua email" disabled>
                                 </div>
                                 <div class="col-12 col-md-auto">
-                                    <button type="button"
+                                    <button type="button" disabled
                                         class="btn btn-outline-brown-dark btn-lg w-100 px-4 text-uppercase fw-semibold">Iscriviti</button>
                                 </div>
                             </div>
-                            <div class="form-check text-white">
-                                <input class="form-check-input" type="checkbox" value="" id="privacyCheck">
-                                <label class="form-check-label" for="privacyCheck">
-                                    Ho letto e accetto <a href="#" class="link-light">l'informativa sulla
-                                        privacy</a>.
-                                </label>
-                            </div>
-                        </form>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="p-5 container-fluid bg-brown-dark text-gray">
+    <footer id="contatti" class="p-5 container-fluid bg-brown-dark text-gray">
         <div class="row justify-content-around">
             <div class="col-12 col-md-2 mb-3">
                 <svg class="svg-about m-0 p-0" xmlns="http://www.w3.org/2000/svg" version="1.0"
@@ -1066,10 +1060,10 @@
             <div class="col-12 col-md-2 mb-3">
                 <h6 class="h6 text-uppercase fw-bold mb-3">Link Utili</h6>
                 <ul class="nav flex-column">
-                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-gray">Home</a></li>
-                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-gray">Chi siamo</a></li>
-                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-gray">I nostri prodotti</a></li>
-                    <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-gray">Laboratorio</a></li>
+                    <li class="nav-item mb-2"><a href="#home" class="nav-link p-0 text-gray">Home</a></li>
+                    <li class="nav-item mb-2"><a href="#chi-siamo" class="nav-link p-0 text-gray">Chi siamo</a></li>
+                    <li class="nav-item mb-2"><a href="#prodotti" class="nav-link p-0 text-gray">I nostri prodotti</a></li>
+                    <li class="nav-item mb-2"><a href="#laboratorio" class="nav-link p-0 text-gray">Laboratorio</a></li>
                     <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-gray">Ordina Online</a></li>
                 </ul>
             </div>
@@ -1099,7 +1093,7 @@
             <div class="col-12 col-md-2 mb-3">
                 <h6 class="h6 text-uppercase fw-bold mb-3">Dove siamo</h6>
                 <div class="d-flex w-100 h-75 rounded-3 overflow-hidden"><img class="w-100 h-100 object-fit-cover"
-                        src="./assets/img/mappa.png">
+                        src="./assets/img/mappa.png" alt="Mappa illustrativa della bottega">
                 </div>
             </div>
         </div>
@@ -1116,6 +1110,7 @@
     </footer>
 
     <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/script.js"></script>
 </body>
 
 </html>

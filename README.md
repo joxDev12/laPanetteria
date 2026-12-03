@@ -1,7 +1,10 @@
-## LINK ALLA DEMO : https://la-panetteria.vercel.app/
 # La Panetteria
 
 Landing page vetrina per una panetteria artigianale, realizzata con HTML, Bootstrap e Sass.
+
+[Apri la demo su Vercel](https://la-panetteria.vercel.app/)
+
+La panetteria, l’indirizzo e i contatti sono dimostrativi. La pagina non gestisce acquisti e non raccoglie iscrizioni alla newsletter.
 
 Il progetto nasce come esercizio frontend per costruire una homepage completa, responsive e visivamente curata per una piccola attività locale. L'obiettivo principale è usare Bootstrap attraverso Sass, personalizzando il tema e i componenti senza scrivere troppo CSS manuale.
 
@@ -61,10 +64,10 @@ laPanetteria/
 
 ## Installazione
 
-Installa le dipendenze:
+Installa le versioni bloccate nel lockfile (verificato con Node.js 24 e npm):
 
 ```bash
-npm install
+npm ci
 ```
 
 Compila il CSS da Sass:
@@ -72,6 +75,8 @@ Compila il CSS da Sass:
 ```bash
 npm run build-css
 ```
+
+Per aprire la pagina come sul sito, con Python 3 avvia `python3 -m http.server 8000 --directory src/dist` e visita [localhost:8000](http://localhost:8000). Il CSS compilato e il bundle Bootstrap sono versionati perché la cartella è utilizzabile anche come sito statico senza build.
 
 Durante lo sviluppo puoi avviare il watch di Sass:
 
@@ -105,6 +110,10 @@ L'interfaccia è costruita con Bootstrap e personalizzata tramite Sass, con l'ob
 ## Stato del progetto
 
 Progetto frontend statico completato come landing page dimostrativa.
+
+## Risorse visive
+
+Il progetto usa Bootstrap, Font Awesome e Google Fonts. La provenienza e le condizioni di riutilizzo delle immagini e dei mockup locali non sono documentate: non presumere che siano liberamente riutilizzabili.
 
 ## Autore
 
